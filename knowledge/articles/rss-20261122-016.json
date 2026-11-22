@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261122-016",
+  "title": "Upload2Shell (CVE-2026-125396)",
+  "source_url": "https://pwn.ai/upload2shell",
+  "source_type": "rss",
+  "summary": "Article URL: https://pwn.ai/upload2shell Comments URL: https://news.ycombinator.com/item?id=50592097 Points: 145 # Comments: 71",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-22T23:57:59+08:00",
+  "updated_at": "2026-11-22T23:57:59+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
