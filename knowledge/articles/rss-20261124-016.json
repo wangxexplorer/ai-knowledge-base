@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261124-016",
+  "title": "Don't keep your SSH keys on disk",
+  "source_url": "https://jola.dev/posts/you-cant-afford-ssh-keys-disk",
+  "source_type": "rss",
+  "summary": "Article URL: https://jola.dev/posts/you-cant-afford-ssh-keys-disk Comments URL: https://news.ycombinator.com/item?id=50609579 Points: 93 # Comments: 66",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-24T03:54:11+08:00",
+  "updated_at": "2026-11-24T03:54:11+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

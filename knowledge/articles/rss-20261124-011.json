@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261124-011",
+  "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+  "source_url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+  "source_type": "rss",
+  "summary": "We built NariQ: 3-bit-or-lower quantizations of Qwen3.8-27B that retain near-BF16 quality across agentic tasks, math, multilingual reasoning, and image understanding. To our knowledge, this is the fir",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-24T03:54:11+08:00",
+  "updated_at": "2026-11-24T03:54:11+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
