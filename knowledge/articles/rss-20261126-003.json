@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261126-003",
+  "title": "Investigating degraded experiences across GitHub products",
+  "source_url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+  "source_type": "rss",
+  "summary": "Article URL: https://www.githubstatus.com/incidents/qn8mfv6q5hlx Comments URL: https://news.ycombinator.com/item?id=50643720 Points: 139 # Comments: 71",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-26T02:28:10+08:00",
+  "updated_at": "2026-11-26T02:28:10+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
