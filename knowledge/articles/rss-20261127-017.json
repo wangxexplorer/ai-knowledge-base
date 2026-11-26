@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261127-017",
+  "title": "Tell HN: Lots of Ask HNs again",
+  "source_url": "https://news.ycombinator.com/item?id=50649864",
+  "source_type": "rss",
+  "summary": "There have been questions about why the /ask page ( https://news.ycombinator.com/ask ) was running dry of Ask HNs - e.g.: Ask HN: Why is Ask HN only showing me 14 posts? - https://news.ycombinator.com",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-27T02:10:19+08:00",
+  "updated_at": "2026-11-27T02:10:19+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
