@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261128-006",
+  "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+  "source_url": "https://bouncemarket.minhanhday.com/",
+  "source_type": "rss",
+  "summary": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-28T01:53:14+08:00",
+  "updated_at": "2026-11-28T01:53:14+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
