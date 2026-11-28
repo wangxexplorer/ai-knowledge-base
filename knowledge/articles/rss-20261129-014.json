@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261129-014",
+  "title": "Knuth: Moratorium on Error Reports",
+  "source_url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+  "source_type": "rss",
+  "summary": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 311 # Comments: 159",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-29T00:40:02+08:00",
+  "updated_at": "2026-11-29T00:40:02+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

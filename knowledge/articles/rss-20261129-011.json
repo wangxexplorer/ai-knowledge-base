@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261129-011",
+  "title": "Farewell",
+  "source_url": "https://github.com/p-e-w/heretic/issues/601",
+  "source_type": "rss",
+  "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 682 # Comments: 287",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-29T00:40:02+08:00",
+  "updated_at": "2026-11-29T00:40:02+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

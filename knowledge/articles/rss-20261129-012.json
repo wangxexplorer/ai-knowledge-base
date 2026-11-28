@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261129-012",
+  "title": "Claude Code sabotage: preliminary benchmarking",
+  "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "source_type": "rss",
+  "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 400 # Comments: 141",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-29T00:40:02+08:00",
+  "updated_at": "2026-11-29T00:40:02+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
