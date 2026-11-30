@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261201-020",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "source_url": "https://weights-as-code.pages.dev/",
+  "source_type": "rss",
+  "summary": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 424 # Comments: 143",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-01T04:53:02+08:00",
+  "updated_at": "2026-12-01T04:53:02+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

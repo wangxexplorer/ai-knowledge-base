@@ -1,0 +1,29 @@
+{
+  "id": "github-20261201-008",
+  "title": "caveman",
+  "source_url": "https://github.com/JuliusBrussee/caveman",
+  "source_type": "github",
+  "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+  "tags": [
+    "ai",
+    "anthropic",
+    "caveman",
+    "claude",
+    "claude-code"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-01T04:53:02+08:00",
+  "updated_at": "2026-12-01T04:53:02+08:00",
+  "metadata": {
+    "stars": 123950,
+    "language": "Go",
+    "author": "JuliusBrussee"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
