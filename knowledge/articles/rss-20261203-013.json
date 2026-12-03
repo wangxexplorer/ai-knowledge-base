@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261203-013",
+  "title": "Zig gets improved float parser/formatter",
+  "source_url": "https://codeberg.org/ziglang/zig/pulls/37793",
+  "source_type": "rss",
+  "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 234 # Comments: 57",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-03T17:52:21+08:00",
+  "updated_at": "2026-12-03T17:52:21+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
