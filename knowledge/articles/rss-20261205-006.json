@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261205-006",
+  "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+  "source_url": "https://arxiv.org/abs/2612.04538",
+  "source_type": "rss",
+  "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee man",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-05T00:41:42+08:00",
+  "updated_at": "2026-12-05T00:41:42+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261205-017",
+  "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+  "source_url": "https://arxiv.org/abs/2612.04779",
+  "source_type": "rss",
+  "summary": "arXiv:2612.04779v1 Announce Type: new Abstract: A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across fea",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-05T00:41:42+08:00",
+  "updated_at": "2026-12-05T00:41:42+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

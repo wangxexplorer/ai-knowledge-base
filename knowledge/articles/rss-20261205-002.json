@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261205-002",
+  "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+  "source_url": "https://arxiv.org/abs/2612.04420",
+  "source_type": "rss",
+  "summary": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agen",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-05T00:41:42+08:00",
+  "updated_at": "2026-12-05T00:41:42+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

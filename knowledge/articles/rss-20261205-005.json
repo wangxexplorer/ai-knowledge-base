@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261205-005",
+  "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+  "source_url": "https://arxiv.org/abs/2612.04470",
+  "source_type": "rss",
+  "summary": "arXiv:2612.04470v1 Announce Type: new Abstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attached",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-05T00:41:42+08:00",
+  "updated_at": "2026-12-05T00:41:42+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
