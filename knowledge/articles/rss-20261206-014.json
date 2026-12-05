@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261206-014",
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "source_url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "source_type": "rss",
+  "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 205 # Comments: 91",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-06T00:51:18+08:00",
+  "updated_at": "2026-12-06T00:51:18+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
