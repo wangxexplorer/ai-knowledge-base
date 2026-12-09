@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261210-002",
+  "title": "Nvidia 10Q",
+  "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+  "source_type": "rss",
+  "summary": "Article URL: https://www.sec.gov/edgar/browse/?CIK=1045810 Comments URL: https://news.ycombinator.com/item?id=50829695 Points: 27 # Comments: 5",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-10T07:07:37+08:00",
+  "updated_at": "2026-12-10T07:07:37+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

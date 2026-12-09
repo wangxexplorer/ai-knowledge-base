@@ -1,0 +1,29 @@
+{
+  "id": "github-20261210-009",
+  "title": "browser-use",
+  "source_url": "https://github.com/browser-use/browser-use",
+  "source_type": "github",
+  "summary": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+  "tags": [
+    "ai-agents",
+    "ai-tools",
+    "browser-agent",
+    "browser-automation",
+    "browser-infrastructure"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-10T07:07:37+08:00",
+  "updated_at": "2026-12-10T07:07:37+08:00",
+  "metadata": {
+    "stars": 123135,
+    "language": "Python",
+    "author": "browser-use"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
