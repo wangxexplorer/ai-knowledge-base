@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261213-014",
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "source_type": "rss",
+  "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 244 # Comments: 62",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-13T07:44:25+08:00",
+  "updated_at": "2026-12-13T07:44:25+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

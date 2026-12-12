@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261213-020",
+  "title": "Show HN: No Slop UI",
+  "source_url": "https://no-slop-ui.dev/",
+  "source_type": "rss",
+  "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in th",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-13T07:44:25+08:00",
+  "updated_at": "2026-12-13T07:44:25+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
