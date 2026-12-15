@@ -1,0 +1,579 @@
+{
+  "source": "github,rss",
+  "collected_at": "2026-12-15T12:33:30+08:00",
+  "query": "AI LLM Agent",
+  "items": [
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "hermes-agent",
+      "title": "hermes-agent",
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 272403,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt"
+      ],
+      "full_name": "NousResearch/hermes-agent",
+      "author": "NousResearch"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "firecrawl",
+      "title": "firecrawl",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 220456,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search"
+      ],
+      "full_name": "firecrawl/firecrawl",
+      "author": "firecrawl"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "ponytail",
+      "title": "ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 213303,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "full_name": "DietrichGebert/ponytail",
+      "author": "DietrichGebert"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "dify",
+      "title": "dify",
+      "source_url": "https://github.com/langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 163084,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai"
+      ],
+      "full_name": "langgenius/dify",
+      "author": "langgenius"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "langchain",
+      "title": "langchain",
+      "source_url": "https://github.com/langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description": "The agent engineering platform.",
+      "stars": 150812,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt"
+      ],
+      "full_name": "langchain-ai/langchain",
+      "author": "langchain-ai"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "awesome-llm-apps",
+      "title": "awesome-llm-apps",
+      "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 148113,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "full_name": "Shubhamsaboo/awesome-llm-apps",
+      "author": "Shubhamsaboo"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "pi",
+      "title": "pi",
+      "source_url": "https://github.com/earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 127184,
+      "language": "TypeScript",
+      "topics": [],
+      "full_name": "earendil-works/pi",
+      "author": "earendil-works"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "caveman",
+      "title": "caveman",
+      "source_url": "https://github.com/JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "stars": 126802,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code"
+      ],
+      "full_name": "JuliusBrussee/caveman",
+      "author": "JuliusBrussee"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "browser-use",
+      "title": "browser-use",
+      "source_url": "https://github.com/browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "stars": 123501,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-infrastructure"
+      ],
+      "full_name": "browser-use/browser-use",
+      "author": "browser-use"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "OpenHands",
+      "title": "OpenHands",
+      "source_url": "https://github.com/OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "stars": 95562,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude-ai",
+        "cli"
+      ],
+      "full_name": "OpenHands/OpenHands",
+      "author": "OpenHands"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "crawl4ai",
+      "title": "crawl4ai",
+      "source_url": "https://github.com/unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "stars": 89016,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud",
+        "crawler",
+        "data-extraction"
+      ],
+      "full_name": "unclecode/crawl4ai",
+      "author": "unclecode"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "deer-flow",
+      "title": "deer-flow",
+      "source_url": "https://github.com/bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": 86471,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai"
+      ],
+      "full_name": "bytedance/deer-flow",
+      "author": "bytedance"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "unsloth",
+      "title": "unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 84060,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning"
+      ],
+      "full_name": "unslothai/unsloth",
+      "author": "unslothai"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "headroom",
+      "title": "headroom",
+      "source_url": "https://github.com/headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "stars": 82094,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression"
+      ],
+      "full_name": "headroomlabs-ai/headroom",
+      "author": "headroomlabs-ai"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "humanizer",
+      "title": "humanizer",
+      "source_url": "https://github.com/blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "stars": 80805,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude"
+      ],
+      "full_name": "blader/humanizer",
+      "author": "blader"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "LlamaFactory",
+      "title": "LlamaFactory",
+      "source_url": "https://github.com/hiyouga/LlamaFactory",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "stars": 76569,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "deepseek",
+        "fine-tuning",
+        "gemma"
+      ],
+      "full_name": "hiyouga/LlamaFactory",
+      "author": "hiyouga"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "MetaGPT",
+      "title": "MetaGPT",
+      "source_url": "https://github.com/FoundationAgents/MetaGPT",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+      "stars": 71744,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "gpt",
+        "llm",
+        "metagpt",
+        "multi-agent"
+      ],
+      "full_name": "FoundationAgents/MetaGPT",
+      "author": "FoundationAgents"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "mem0",
+      "title": "mem0",
+      "source_url": "https://github.com/mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "stars": 70508,
+      "language": "Python",
+      "topics": [
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "full_name": "mem0ai/mem0",
+      "author": "mem0ai"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "context7",
+      "title": "context7",
+      "source_url": "https://github.com/upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "stars": 66426,
+      "language": "TypeScript",
+      "topics": [
+        "llm",
+        "mcp",
+        "mcp-server",
+        "vibe-coding"
+      ],
+      "full_name": "upstash/context7",
+      "author": "upstash"
+    },
+    {
+      "source": "github",
+      "source_type": "github",
+      "name": "ai-agent-book",
+      "title": "ai-agent-book",
+      "source_url": "https://github.com/bojieli/ai-agent-book",
+      "url": "https://github.com/bojieli/ai-agent-book",
+      "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+      "stars": 61526,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-memory",
+        "ai-agent",
+        "book",
+        "coding-agent"
+      ],
+      "full_name": "bojieli/ai-agent-book",
+      "author": "bojieli"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "source_url": "https://arxiv.org/abs/2612.17398",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "description": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in the frozen primary record were below severity 2. Among the 40 extension cases, 33 were N/0 and seven received historical severity 1, mostly for legibility, provenance, or interface presentation rather than established semantic mismatch. Claude reassessed ten extension cases with primary classifications withheld but semantic contracts shared; Google Gemini then reassessed the same ten with both earlier label sets withheld. At the severity-2 threshold, primary-Claude agreement was 9/10, primary-Gemini 10/10, Claude-Gemini 9/10, and all three agreed in 9/10 cases. Audit 12 was the sole threshold disagreement: the primary audit and Gemini rated an unused absolute-irreducibility premise A/1, whereas Claude rated it A/2. No workflow identified a severity-3-or-4 discrepancy. The cross-provider reassessment reduces one organisational-independence concern but remains contract-shared and author-supervised rather than independent human replication. Gemini's treatment of historical severity-1 representation/provenance cases supports separating auxiliary legibility and provenance observations from semantic severity. This methodological case study has no independently fixed material-positive control, so we report case-level calibration rather than prevalence, sensitivity, or false-negative rates.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "source_url": "https://arxiv.org/abs/2612.17405",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "description": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop. We instantiate this framework in ATSG (Algorithmic Trading Strategy Generator). Given an asset ticker, ATSG produces a natural-language strategy, corresponding Python code, and a reproducible backtest report. The LLM is used during strategy design/code generation, but not during trading-time execution. Auditability is enhanced by exposing the rules, implementation, and execution results for inspection. We evaluate ATSG on 19 assets spanning equities, commodities, and cryptocurrency. For each asset, ATSG generates 5 candidates. In full-window backtests, the candidate set attains the strongest trade-level Sharpe statistic for 14/19 assets and the least severe normalized drawdown for 14/19 assets relative to Momentum and simple-moving-average baselines. Under a strict chronological out-of-sample split, at least one frozen ATSG candidate attains the strongest trade-level Sharpe statistic for 12/19 assets. Independent LLM judges assign an average clarity-and-consistency score of 3.53/5. These results demonstrate the feasibility of using LLMs to synthesize traceable and reproducible strategy artifacts under simplified backtesting assumptions.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "source_url": "https://arxiv.org/abs/2612.17422",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "description": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%. Further analysis shows that the dominant failure in the latter configuration is not a collapse in answer quality, but unstable compliance of the historical domain-SFT configuration with the structured citation protocol, leading to missing, invalid, or deterministically unresolvable citation IDs. Motivated by this observation, we separate reliability in high-constraint RAG systems into three layers: evidence availability, answer correctness, and provenance integrity. We further adopt a simple deterministic provenance design in which the language model returns only an answer and local citation IDs from the current evidence package, while formal source information is resolved by software from those IDs. We provide a layered evaluation method and an accompanying synthetic reference implementation for validating local citations, deterministic provenance resolution, and representative failure modes.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "source_url": "https://arxiv.org/abs/2612.17425",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "description": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature fuel cells, the invariant holds without exception, confirming that internal relaxation timescales span over four decades without topological assumptions.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "source_url": "https://arxiv.org/abs/2612.17446",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "description": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of validity against the specific null hypothesis, design matrix, and assumption class set by the scientist, who withholds the data. An important aspect of the design of the protocol is to confront major tensions and statistical paradoxes which are pertinent to this hypothesis testing problem, namely the Bahadur-Savage theorem, Lindley's paradox, and the notion that \"all models are wrong\". We demonstrate the protocol on thirteen datasets across science, policy, medicine and AI, with finite-sample p-values and e-values derived and machine-checked by AI, finding strong evidence in several cases under declared variance and error bounds. At those sample sizes, asymptotic p-values based on the CLT cannot be supported without further assumptions.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "source_url": "https://arxiv.org/abs/2612.17451",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "description": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen valid action orderings better than the tested total-order and sequence models. On $\\tau$ 3-Retail, RPOS learns an explicit library of partial-order skills and transitions between them, making within-skill precedence relations and between-skill transitions transparent. Finally, on 120 paired synthetic Retail tasks, an executor combining the learned library before evaluation reduces online token use by 86.97% relative to a stepwise agent while meeting a prespecified non-inferiority margin for strict task success.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "source_url": "https://arxiv.org/abs/2612.17452",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "description": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for characterizing the reasoning information spectrum of MLLMs. At each reasoning step, we decompose multimodal information into redundant, unique, and synergistic components, enabling a quantitative assessment of the faithfulness between explicit reasoning and actual information dependence. This yields an architecture-agnostic, step-wise analysis of multimodal information dynamics. Our framework investigates (i) whether explicit chains of thought faithfully reflect dynamic modality dependence, and (ii) how unique, redundant, and synergistic information evolve to drive subsequent reasoning. By extending PID from final predictions to step-wise generation, we provide a dynamic view of how multimodal information is used, transformed, and integrated throughout reasoning.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "source_url": "https://arxiv.org/abs/2612.17453",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "description": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving audiovisual memory with a unified omnimodal model. Progressive construction propagates scene and entity context across clips to build Episodic Memory, explicitly preserving visual events, speaker associations, utterance-aligned paralinguistic attributes, environmental sounds, and music. Retrospective auditing uses later evidence to revise earlier identity assignments and update affected records, while consolidation distills reusable knowledge into Core Memory. Query-aware routing reuses textual memories and selectively revisits source audiovisual clips in Native Memory when additional perceptual evidence is needed. Evaluations on M3-Bench-Robot, M3-Bench-Web, and VideoOdyssey-AV demonstrate the highest overall accuracy among evaluated systems, with substantial gains over memory baselines on Sound and Music questions. Ablations demonstrate the benefits of auditory fields, retrospective auditing, and complementary memory sources, while efficiency analysis shows a favorable trade-off among accuracy, construction overhead, and query costs.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "When Should Agents Build Reusable Tools?",
+      "source_url": "https://arxiv.org/abs/2612.17463",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "description": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive Acquisition (DSA), a controller that combines recurrence estimates with uncertainty in current success, durable admission, and future reuse. In a separable model where each tool serves one recurring task type, we derive the exact finite-horizon optimal policy and decompose the cost gap of building when a task type first appears; on an executable API-migration benchmark with 108 LLM-generated candidates, DSA lowers modeled cost by 6.7% over 200 heavy-tailed task sequences, relative to a pattern-level baseline that builds when each pattern first appears. These results frame agent self-improvement as a sequential investment problem over reusable capabilities.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "source_url": "https://arxiv.org/abs/2612.17495",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "description": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such as API references describes a service's interface rather than its world. Second, complex worlds call for a synthesis pipeline tailored to each service. To address them, we present MetaEnv, in which a meta-agent (1) infers the state and rules the source documentation leaves implicit and (2) designs and orchestrates a pipeline of LLM subagents tailored to each service. With MetaEnv, we build 779 environments that keep as much state as the largest prior environments and enforce 3.6 times more rules and 8.2 times more rules that depend on other types of records than prior work on average. Across three LLM backbones, agents trained with MetaEnv outperform those trained on the strongest prior synthesis method by at least 11.4 points on average across four stateful tool-use benchmarks. Analyses show that both components of MetaEnv raise world complexity and that higher complexity yields stronger agents, identifying it as an overlooked axis for scaling environment synthesis.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+      "source_url": "https://arxiv.org/abs/2612.17521",
+      "url": "https://arxiv.org/abs/2612.17521",
+      "description": "arXiv:2612.17521v1 Announce Type: new Abstract: Oral argument is the one public moment at which appellate judges react to the parties before they decide. Research on the U.S. Supreme Court has shown that justices' questions and vocal pitch carry information about their votes, but that evidence comes from a single court, relies on hand-built measures, and has rarely been tested on cases a prediction model could not have seen. We study 8,581 argued appeals in seven federal courts of appeals (23,347 judge votes, 2007-2026) and 303 Supreme Court cases. Every argument is transcribed, each remark is attributed to a judge on the panel, its pitch and loudness are measured against that judge's own voice, and its stance toward the arguing lawyer is labeled by a large language model and audited by a second model from a different provider (89% agreement, $\\kappa=0.80$). Three results stand out. First, the asymmetry of judicial hostility is the dominant signal: one standard deviation more hostility toward a side lowers the odds of a vote for that side by 39%, the association has the same sign for all 25 focal judges, and pitch adds a smaller, separate signal that reproduces the Supreme Court finding in the circuits. Second, on 279 appeals decided after the end of a language model's training data, with outcomes hidden, the model reading the transcript calls 80% of outcomes correctly (AUC 0.87), against 65% for always predicting affirmance; voice measurements, the judges' most similar past cases, and our feature model add nothing. Third, linking 8,372 written decisions back to the arguments shows that judges raised 86% of the facts the court later called decisive, and that 75% of their remarks about the facts the court relied on were hostile when aimed at the side the fact hurt, against 54% when aimed at the side it helped. We discuss what these signals can support, where they fail, and the limits privacy law places on judge-level analytics.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "source_url": "https://arxiv.org/abs/2612.17588",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "description": "arXiv:2612.17588v1 Announce Type: new Abstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evaluated based on how closely it agrees with the expert. The logic is that if the expert is known to be a good judge of candidate quality, then higher agreement between the screener and the expert must be helpful, or at least not harmful, to the overall selection quality. We show that when there is excessive agreement between the screener and the expert, the screener can be detrimental to the overall selection quality compared to random shortlisting, even when both the screener and the expert can predict candidate quality well on their own. Using an analytical model of a two-stage pipeline, we characterize the critical agreement threshold above which the screener can lower the expected quality of the selected pool compared to random shortlisting. We illustrate the model using recruiter and hiring manager decisions from approximately 799,000 application records across 3,608 job postings. Under a conservative prior on stage accuracy, the estimated probability that screening lowers the expected quality of selected applicants relative to random shortlisting averages 26% across the 355 held-out postings in our analysis. We discuss how common human-AI design choices such as training on proxy targets, feature overlap, and anchoring can create excess agreement and provide practical guidelines for monitoring and auditing screener performance.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+      "source_url": "https://arxiv.org/abs/2612.17594",
+      "url": "https://arxiv.org/abs/2612.17594",
+      "description": "arXiv:2612.17594v1 Announce Type: new Abstract: Every new style knitted on a computerized flat-knitting machine needs a program, and that program is written by a specialist who converts garment measurements into needle and course counts, chooses stitch structures and settings, and revises the program after each knitted sample. Research on machine knitting has produced compilers and design tools for shapes and patterns, but almost no public data shows how production programs are written and corrected. We describe a record of expert programming kept at a U.S. knitwear development facility, release a de-identified benchmark of 158 Stoll SINTRAL programs from 102 swatches, each paired with the stitch density measured on the knitted swatch, and report what the expert revisions look like. Between consecutive versions, the expert changed a median of about half of a program, and 55 percent of revisions changed a stitch-length setting. A retrieval baseline that copies the closest earlier program matches a median of 33 percent of the lines of the program the expert finally accepted. We also release an open library that generates garment points of measure from pattern files, which reproduces all 50 measurements of a human specialist on its reference garment.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "source_url": "https://arxiv.org/abs/2612.17637",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "description": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior. We present ToolVisor, which makes live write tools safe for speculative execution by virtualizing tool interfaces rather than the underlying services. Without releasing writes or replicating service state, ToolVisor keeps each write's effects in a session-private log and merges them into live read responses, so dependent calls observe speculative changes. A shared runtime provides stable identities for objects that do not yet exist and controlled release of deferred writes; service-specific handlers define how each write changes later reads. We also characterize when speculative reads can be reconstructed exactly and what handlers do otherwise. ToolVisor is deployed in Microsoft's Copilot Tuning, where it virtualizes 713 tools across 26 tool servers and, in one tenant, served 12.28 million tool calls in November 2026. Tuning with virtualized tools instead of mocks raises task pass rates from 66.7% to 83.3% for model tuning and from 38.2% to 48.0% for skill tuning. In inference-time search, virtualization lets tree search explore alternative writes before committing, raising pass@1 on 600 AutomationBench tasks from 48.6% to 77.0%. In production tuning, virtualization also cuts per-trajectory tool latency by 11% across 548 trajectories. Handlers need a median of 598 lines per tool server, and inspection finds that exact reconstruction is possible for 96.5% of tools; the rest, mostly search tools, depend on service semantics that their interfaces do not expose.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+      "source_url": "https://arxiv.org/abs/2612.17669",
+      "url": "https://arxiv.org/abs/2612.17669",
+      "description": "arXiv:2612.17669v1 Announce Type: new Abstract: Purpose: To demonstrate how out-of-distribution (OOD) detection can be used in clinical practice to identify patients who differ from those represented in the development of the ADFICE_IT fall prediction model and for whom the model may provide unreliable predictions, supporting safer clinical decision-making. Methods: The ADFICE_IT model was originally developed using data from community-dwelling older adults and implemented in a clinical decision support system being evaluated in an ongoing clinical trial. We applied an autoencoder-based OOD detection approach to a prospectively collected external dataset of geriatric outpatients to identify patients whose characteristics differed from those of the model's development population. We then compared model discrimination, calibration, and prediction error between patients identified as underrepresented and the remaining patients. We also examined the patient characteristics associated with underrepresentation. Results: The model's ability to distinguish between patients who did and did not experience a fall was lower among underrepresented patients (AUC 0.55, 95% CI 0.51-0.58) than among the remaining patients (AUC 0.64, 95% CI 0.62-0.66), with poorer calibration. Prediction error increased as patients differed more from the model's development population, with the Brier score increasing from 0.18 (95% CI 0.15-0.22) to 0.26 (95% CI 0.23-0.30). Underrepresentation was associated with several patient characteristics, including incontinence medication and antiepileptic drug use, highlighting the diversity of these patients. Conclusion: This clinical application demonstrates how OOD detection can help identify patients who differ substantially from the development population and for whom predictions may be less reliable. By identifying these patients, OOD detection could provide an additional safeguard in clinical practice.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+      "source_url": "https://arxiv.org/abs/2612.17689",
+      "url": "https://arxiv.org/abs/2612.17689",
+      "description": "arXiv:2612.17689v1 Announce Type: new Abstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB) with ~2,000 RNA structures compared to nearly 200,000 proteins. This severe data scarcity renders direct, end-to-end deep learning models (such as AlphaFold) ineffective for RNA. While high-throughput 2D chemical probing experiments offer an accessible alternative by measuring local nucleotide flexibility, their use has traditionally been restricted to informing 2D secondary structure prediction. Given the hierarchical nature of RNA, with primary sequence determining 2D structure and 2D structure governing 3D folds, it seems plausible that RNA 3D structures could be modeled from 2D chemical probing data. Here, we demonstrate that an autonomous AI agent, powered by a frozen Large Language Model (LLM), can bridge this gap by directly translating 2D chemical reactivity profiles into 3D distance restraints for tertiary structure reconstruction. Equipped with domain-specific tools for quantifying base flexibility, deriving distance restraints, and iteratively validating structures, our agent autonomously orchestrates the multi-step reasoning required to fold an RNA in 3D space. On a dataset of 148 RNAs, the agent generated structures as close as 3.18{\\AA} to a target PDB structure by heavy-atom RMSD, validating 2D probing as a robust proxy for 3D modeling while compressing nearly three years of manual heuristic engineering into three months of autonomous development. These results establish a novel paradigm for RNA structure determination and demonstrate that reframing biophysical modeling as an LLM-guided constrained search can unlock entirely new methods from accessible experimental data.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+      "source_url": "https://arxiv.org/abs/2612.17732",
+      "url": "https://arxiv.org/abs/2612.17732",
+      "description": "arXiv:2612.17732v1 Announce Type: new Abstract: Recent research in Procedural Content Generation via Reinforcement Learning (PCGRL) has increasingly adopted natural-language instructions as a flexible and scalable conditioning modality for controllable game content generation. A key step toward more generalizable PCGRL is to develop policies that reuse transferable design principles while adapting them to domain-specific conventions. However, cross-domain generalization remains challenging because condition semantics are domain-dependent, while target-domain supervision is often sparse. We propose ReWARD, which aligns semantic representation directions across domains while preserving domain-specific condition meanings and predicts rewards for unannotated target-domain instructions. In a five-fold domain-wise evaluation, our approach improves average unseen-domain controllability by 12.1% relative to the strongest prior baseline, demonstrating effective adaptation under limited supervision across all five target domains.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "source_url": "https://arxiv.org/abs/2612.17741",
+      "url": "https://arxiv.org/abs/2612.17741",
+      "description": "arXiv:2612.17741v1 Announce Type: new Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+      "source_url": "https://arxiv.org/abs/2612.17751",
+      "url": "https://arxiv.org/abs/2612.17751",
+      "description": "arXiv:2612.17751v1 Announce Type: new Abstract: Scientific publications in materials science rely extensively on compound figures composed of diverse sub-figure panels to communicate experimental data. Automated classification of these individual panels into a structured, domain-specific taxonomy is a foundational prerequisite for downstream scholarly document understanding tasks, including structured data extraction, knowledge graph population, and scientific visual question answering. This paper presents a unified comparative study of three vision-language methodologies for Task 1 (Classification) of the Sci-ImageMiner Competition at ICDAR 2026, focusing on Atomic Layer Deposition and Etching (ALD/E) literature. We investigate two distinct paradigms: a discriminative framework that fuses visual embeddings with figure-caption text embeddings via a learnable gating mechanism;and two generative conditional text generation frameworksthat adapt the VLMs. Within the generative paradigm, we compare a streamlined, purely visual taxonomy-prompting approach against a diagnostic-driven approach that takes panel-level caption text in the prompt. On the official evaluation test set, the discriminative framework achieves a micro F1 score of 0.72 the caption-guided generative framework achieves a micro F1 score of 0.73, and the taxonomy-prompted generative framework achieves a micro F1 score of 0.77.",
+      "feed_name": "ArXiv AI"
+    },
+    {
+      "source": "rss",
+      "source_type": "rss",
+      "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+      "source_url": "https://arxiv.org/abs/2612.17756",
+      "url": "https://arxiv.org/abs/2612.17756",
+      "description": "arXiv:2612.17756v1 Announce Type: new Abstract: Spectroscopic material identification combines measured signals, reference libraries and chemical interpretation. Evaluating these capabilities requires experimental data with explicit material identities and reference spaces. We introduce SpectraNet, a multimodal resource containing 241,194 experimental Raman, X-ray diffraction (XRD), infrared and mass spectra across 50,046 release-level material identities. A curated Raman/XRD benchmark supports five retrieval tasks with independent query measurements and full reference galleries. Deterministic peak matching achieves Recall@1 of 60.12% for Raman, 63.67% for XRD and 66.53% for Raman+XRD fusion; Recall@10 reaches 81.91-89.96%. Lightweight CNNs perform substantially worse on material-disjoint test queries, and a Raman-XRD dual encoder retrieves near random expectation. We separately evaluate Claude Opus 4.5, Gemini 2.5 Pro and GPT-5.2 on 40 experimental spectra under seven open-ended identification conditions. Of 840 responses, identity adjudication confirms 19 (2.26%), all involving Quartz or Rutile from XRD input; 91 provide partial composition or family matches. Supplied peak lists and reasoning prompts leave identification accuracy low. SpectraNet provides a traceable experimental testbed for reference retrieval, multimodal alignment and foundation-model material identification.",
+      "feed_name": "ArXiv AI"
+    }
+  ]
+}

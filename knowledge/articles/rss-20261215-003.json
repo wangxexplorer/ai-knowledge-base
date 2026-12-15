@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261215-003",
+  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+  "source_url": "https://arxiv.org/abs/2612.17422",
+  "source_type": "rss",
+  "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-15T12:34:26+08:00",
+  "updated_at": "2026-12-15T12:34:26+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

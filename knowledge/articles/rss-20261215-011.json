@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261215-011",
+  "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+  "source_url": "https://arxiv.org/abs/2612.17521",
+  "source_type": "rss",
+  "summary": "arXiv:2612.17521v1 Announce Type: new Abstract: Oral argument is the one public moment at which appellate judges react to the parties before they decide. Research on the U.S. Supreme Court has shown t",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-15T12:34:26+08:00",
+  "updated_at": "2026-12-15T12:34:26+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

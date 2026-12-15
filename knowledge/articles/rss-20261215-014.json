@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261215-014",
+  "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+  "source_url": "https://arxiv.org/abs/2612.17637",
+  "source_type": "rss",
+  "summary": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: obse",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-15T12:34:26+08:00",
+  "updated_at": "2026-12-15T12:34:26+08:00",
+  "metadata": {
+    "feed_name": "ArXiv AI"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
