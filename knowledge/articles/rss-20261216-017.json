@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261216-017",
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "source_url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "source_type": "rss",
+  "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 175 # Comments: 105",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-16T11:30:34+08:00",
+  "updated_at": "2026-12-16T11:30:34+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
