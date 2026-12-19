@@ -1,0 +1,29 @@
+{
+  "id": "github-20261219-010",
+  "title": "dsh-our-free-model",
+  "source_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "source_type": "github",
+  "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并",
+  "tags": [
+    "ai-agents",
+    "ai-gateway",
+    "deepseek",
+    "deepseek-harness",
+    "desktop-app"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-19T21:53:43+08:00",
+  "updated_at": "2026-12-19T21:53:43+08:00",
+  "metadata": {
+    "stars": 99861,
+    "language": "JavaScript",
+    "author": "Ebony-Vinyl"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

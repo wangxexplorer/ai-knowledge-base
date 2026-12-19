@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261219-017",
+  "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+  "source_url": "https://github.com/emberian/swarmholler",
+  "source_type": "rss",
+  "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-19T21:53:43+08:00",
+  "updated_at": "2026-12-19T21:53:43+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
