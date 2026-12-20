@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261220-010",
+  "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+  "source_url": "https://github.com/gianklug/esp-dect",
+  "source_type": "rss",
+  "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 120 # Comments: 40",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-20T22:06:59+08:00",
+  "updated_at": "2026-12-20T22:06:59+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

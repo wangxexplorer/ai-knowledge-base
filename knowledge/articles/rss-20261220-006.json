@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261220-006",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "source_url": "https://news.ycombinator.com/item?id=50975131",
+  "source_type": "rss",
+  "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-20T22:06:59+08:00",
+  "updated_at": "2026-12-20T22:06:59+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
