@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261224-019",
+  "title": "Paged Out Issue #10 [pdf]",
+  "source_url": "https://pagedout.institute/download/PagedOut_010.pdf",
+  "source_type": "rss",
+  "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 291 # Comments: 27",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-24T23:28:04+08:00",
+  "updated_at": "2026-12-24T23:28:04+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
