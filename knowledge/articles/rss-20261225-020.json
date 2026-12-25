@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261225-020",
+  "title": "Zerotier Data Security Incident",
+  "source_url": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "source_type": "rss",
+  "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 158 # Comments: 63",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-25T23:30:22+08:00",
+  "updated_at": "2026-12-25T23:30:22+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

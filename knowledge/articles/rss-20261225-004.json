@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261225-004",
+  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+  "source_url": "https://github.com/cl3m/swift-native",
+  "source_type": "rss",
+  "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to p",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-25T23:30:22+08:00",
+  "updated_at": "2026-12-25T23:30:22+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
