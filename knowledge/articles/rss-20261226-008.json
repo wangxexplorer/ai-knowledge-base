@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261226-008",
+  "title": "Simpler, Faster, Alternative to Nix",
+  "source_url": "https://namios.dev/#",
+  "source_type": "rss",
+  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 73 # Comments: 31",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-26T22:43:24+08:00",
+  "updated_at": "2026-12-26T22:43:24+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

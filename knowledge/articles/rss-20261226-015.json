@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261226-015",
+  "title": "Bookworm is a 3D PDF reader",
+  "source_url": "https://github.com/resarytrew/bookworm",
+  "source_type": "rss",
+  "summary": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 55 # Comments: 20",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-26T22:43:24+08:00",
+  "updated_at": "2026-12-26T22:43:24+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}

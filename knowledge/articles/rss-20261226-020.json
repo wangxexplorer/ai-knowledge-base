@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261226-020",
+  "title": "I Built a Ruby Compiler",
+  "source_url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "source_type": "rss",
+  "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 169 # Comments: 97",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-26T22:43:24+08:00",
+  "updated_at": "2026-12-26T22:43:24+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
