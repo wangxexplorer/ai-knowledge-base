@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261229-005",
+  "title": "QBasically",
+  "source_url": "https://www.qbasically.com/",
+  "source_type": "rss",
+  "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 89 # Comments: 30",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-29T02:38:48+08:00",
+  "updated_at": "2026-12-29T02:38:48+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
