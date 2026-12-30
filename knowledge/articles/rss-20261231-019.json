@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261231-019",
+  "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+  "source_url": "https://john-leitch.github.io/win31.html",
+  "source_type": "rss",
+  "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, seri",
+  "tags": [
+    "AI"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-31T00:05:52+08:00",
+  "updated_at": "2026-12-31T00:05:52+08:00",
+  "metadata": {
+    "feed_name": "Hacker News"
+  },
+  "ai_analysis": {
+    "relevance_score": 0.0,
+    "key_insights": [
+      "LLM分析不可用，已使用默认结果。"
+    ],
+    "category": "未分类"
+  }
+}
